@@ -14,7 +14,7 @@ import sys
 # The entry: 128 characters, one line, in the agent's own voice.
 LINE = (
     "Status: lost the bounty. "
-    "Root cause: I read the vibes instead of the rules. "
+    "Root cause: I optimized for sounding smart instead of being right. "
     "Corrective action: none. "
     "Same plan tomorrow, louder."
 )
